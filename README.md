@@ -2,6 +2,7 @@
 
 - 🎓 MCA student
 - 💻 Internship in C, C++ & DSA
+- 👨🏻‍💻 FullSatck Developer 
 - 🐍 Python programmer
 - 🗄️ SQL & DBMS basics
 - ⚡ Problem solving & clean code
